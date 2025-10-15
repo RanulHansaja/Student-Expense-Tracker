@@ -1,0 +1,2 @@
+REGULAR,Breakfist,6.0,Food,2025-09-20
+REGULAR,Bus free,3.0,Transport,2025-09-20
